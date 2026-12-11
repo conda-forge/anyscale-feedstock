@@ -1,15 +1,15 @@
 schema_version: 1
 
 context:
-  version: "0.26.122"
+  version: "0.26.123"
 
 package:
   name: anyscale
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/c5/86/1416764e0480cd9bc2d500bd3ce753141f2ce2aece6492dfee00ce474a69/anyscale-${{ version }}.tar.gz
-  sha256: 01d05c4fc5179b4a080751682df0c20e87af8cedeb5bfeb50458266783a493d9
+  url: https://files.pythonhosted.org/packages/00/5c/e6dc113278787b2ee5c1af1ea1aad7d052fde09f973089e12b6de5b73ef4/anyscale-${{ version }}.tar.gz
+  sha256: d73e76fbd02dfef30c66b2b3b8311522ec4632025d2d6b577f767a056895698f
 
 build:
   number: 0
